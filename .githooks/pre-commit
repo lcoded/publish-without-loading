@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# Commit gate: nothing is committed unless scripts/verify.sh passes.
+# Turn on once per clone: git config core.hooksPath .githooks
+exec "$(git rev-parse --show-toplevel)/scripts/verify.sh"
